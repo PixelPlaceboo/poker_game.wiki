@@ -6,7 +6,8 @@
 
 ***
 
-#> Odzy­waj się tyl­ko wte­dy, gdy wiesz, o co chodzi. 
-#> _Sokrates_
+> Odzy­waj się tyl­ko wte­dy, gdy wiesz, o co chodzi. 
+> _Sokrates_
 
+***
 
